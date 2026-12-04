@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>404 · Peilin (Larry) Zhong</title>
+<script>
+  // This repository's pages live under larryzpl123.github.io/<repo>/, so a missing page here would get GitHub's
+  // plain 404. Show the site's own 404 page instead, at the same address.
+  fetch('/404.html').then(function (r) { if (!r.ok) throw r; return r.text(); })
+    .then(function (h) { document.open(); document.write(h); document.close(); })
+    .catch(function () { location.replace('/404.html'); });
+</script>
+</head>
+<body>
+<noscript><p>This page doesn&rsquo;t exist. <a href="/">Home</a></p></noscript>
+</body>
+</html>
