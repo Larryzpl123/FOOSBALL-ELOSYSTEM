@@ -65,20 +65,20 @@ The Elo rating system calculates the relative skill levels of players in two-pla
 1. **Initial Ratings**: Each player starts with a base rating (typically 1500).
 2. **Rating Calculation**: After a match, the new ratings are calculated using the formula:
 
-   \[
+   $$
    R' = R + K \times (S - E)
-   \]
+   $$
 
    Where:
-   - \( R' \) = new rating
-   - \( R \) = current rating
-   - \( K \) = development coefficient (a value that determines how much ratings can change, typically between 10 and 40)
-   - \( S \) = actual score (1 for a win, 0 for a loss)
-   - \( E \) = expected score, calculated as:
+   - $R'$ = new rating
+   - $R$ = current rating
+   - $K$ = development coefficient (a value that determines how much ratings can change, typically between 10 and 40)
+   - $S$ = actual score (1 for a win, 0 for a loss)
+   - $E$ = expected score, calculated as:
 
-   \[
-   E = \frac{1}{1 + 10^{((R_{opponent} - R)/400)}}
-   \]
+   $$
+   E = \frac{1}{1 + 10^{(R_{opponent} - R)/400}}
+   $$
 
    This expected score reflects the probability of winning based on current ratings.
 
