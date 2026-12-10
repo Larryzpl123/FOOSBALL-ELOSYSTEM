@@ -62,7 +62,7 @@ example : pp
 
 The Elo rating system calculates the relative skill levels of players in two-player games. Here's how it works:
 
-1. **Initial Ratings**: Each player starts with a base rating (typically 1500).
+1. **Initial Ratings**: Each player starts with a base rating.
 2. **Rating Calculation**: After a match, the new ratings are calculated using the formula:
 
    $\displaystyle R' = R + K \times (S - E)$
