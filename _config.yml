@@ -1,5 +1,5 @@
 # Added by Larryzpl123.github.io (.github/workflows/project-404.yml) so this README page uses the main site's look.
-remote_theme: Larryzpl123/site-theme@81df59e4c612344909baf464ca1c9940b74cceec
+remote_theme: Larryzpl123/site-theme@2342358491af7fd72f70192cc6d6bf089d752abd
 plugins:
   - jekyll-remote-theme
 include:
